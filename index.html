@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stopwatch Timer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1 class="app-title">Stopwatch Timer</h1>
+        </header>
+
+        <!-- Main Stopwatch Display -->
+        <main class="stopwatch-main">
+            <div class="time-display">
+                <div class="time-digits" id="timeDisplay">00:00:00</div>
+            </div>
+
+            <!-- Control Buttons -->
+            <div class="controls">
+                <button id="startBtn" class="btn btn--control btn--start">START</button>
+                <button id="pauseBtn" class="btn btn--control btn--pause hidden">PAUSE</button>
+                <button id="lapBtn" class="btn btn--control btn--lap" disabled>LAP</button>
+                <button id="resetBtn" class="btn btn--control btn--reset">RESET</button>
+            </div>
+        </main>
+
+        <!-- Lap Times Section -->
+        <section class="lap-section">
+            <h2 class="lap-title">Lap Times</h2>
+            <div class="lap-container" id="lapContainer">
+                <div class="no-laps" id="noLaps">No lap times recorded</div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2025 Riya Katiyar. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
